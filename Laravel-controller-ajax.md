@@ -3,7 +3,7 @@
     `white-space: pre-wrap;`
 `}`
 `</style>`
-```
+
 public function checkStoreTableRestaurantAjax(Request $request) {
         $duplicate = 0;
         $duplicateMessage = '';
@@ -78,4 +78,3 @@ public function checkStoreTableRestaurantAjax(Request $request) {
         ];
         return response()->json($response);
     }
-```
