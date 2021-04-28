@@ -1,3 +1,8 @@
+<style>
+pre {
+    white-space: pre-wrap;
+}
+</style>
 ```
 public function checkStoreTableRestaurantAjax(Request $request) {
         $duplicate = 0;
