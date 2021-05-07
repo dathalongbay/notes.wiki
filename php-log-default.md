@@ -2,7 +2,7 @@
 $fileLog = date("d_m_Y");
 $pluginlog=ABSPATH."/logs/$fileLog.log";
 $time = time();
-$meg_log='['.date("Y-m-d H:i:s", $time).' request UTC] : '.print_r(" -- log $time --",true).PHP_EOL;
+$meg_log='['.date("Y-m-d H:i:s", $time).' request UTC] : '.print_r(" -- log date("Y-m-d H:i:s", $time) --",true).PHP_EOL;
 error_log($meg_log, 3,$pluginlog);
 
 $rawData = file_get_contents("php://input");
