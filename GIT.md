@@ -6,5 +6,6 @@ git commit -m 'message'
 git pull
 git push origin master
 git checkout -b dev main
+Or you can use the -u flag (upstream) when you make your first push:
 git push -u origin BRANCH
 ```
