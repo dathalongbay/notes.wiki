@@ -10,4 +10,5 @@
 9 - access new-domain/wp-admin.php to save permanlink in setting
 10 - done 
 ref : https://www.wpexplorer.com/migrating-wordpress-website/
+https://wordpress.org/support/article/moving-wordpress/
 ```
