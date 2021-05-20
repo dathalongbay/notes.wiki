@@ -1,0 +1,1 @@
+https://www.codewall.co.uk/how-to-return-http-status-codes-in-php/
