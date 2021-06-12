@@ -9,3 +9,11 @@
                     ->where('booking_seat_schedules.end_time', '>=', $today);
             })
 ```
+
+closure 
+```
+  ->where(function ($query) use ($today){
+                $query->where('booking_seat_schedules.start_time', '<=', $today)
+                    ->where('booking_seat_schedules.end_time', '>=', $today);
+            })
+```
