@@ -1,4 +1,4 @@
-`<?php
+```<?php
 $sql = "SELECT
 	`booking_seat_schedules`.`id`,
 	`booking_seat_schedules`.`restaurant_code`,
@@ -27,4 +27,4 @@ WHERE
 		OR ( DATE( booking_seat_schedules.end_time ) = '2021-06-12' ) 
 	) 
 	AND `booking_seat_schedules`.`source` = 2 
-	AND `booking_seat_schedules`.`restaurant_code` = 3";`
+	AND `booking_seat_schedules`.`restaurant_code` = 3";```
