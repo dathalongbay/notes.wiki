@@ -1,0 +1,1 @@
+https://viblo.asia/p/subqueries-trong-mysql-L4x5xyVmKBM
