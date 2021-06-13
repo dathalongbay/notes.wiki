@@ -1,0 +1,1 @@
+https://viblo.asia/p/mot-so-cach-su-dung-raw-db-query-trong-laravel-3P0lPq145ox
